@@ -1,5 +1,3 @@
-# serstuksofia517-del-
-personal
 # Hi, I'm Sophie 👋
 
 IT technician student.
